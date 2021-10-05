@@ -1,8 +1,9 @@
 # Perguntas-e-Respostas-QA wiki!
 
-Esse repo será utilizado para concentrar "Perguntas e Respostas" utilizadas em vídeos sobre perguntas que podem pintar nas entrevistas para uma posição de Tester
+Esse repo será utilizado para concentrar "Perguntas e Respostas" utilizadas em vídeos sobre perguntas que podem surgir nas entrevistas para uma posição de Tester/Quality Engennier
 
-[1](https://github.com/AntonioAraujo17/Perguntas-e-Respostas-QA/wiki/Teste)
+
+[Top 25 Perguntas e respostas sobre o comportamento do QA](https://github.com/AntonioAraujo17/Perguntas-e-Respostas-QA/wiki/Teste)
 
 
 
